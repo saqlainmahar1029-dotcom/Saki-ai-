@@ -1,0 +1,385 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global Safety Net: Default-deny everything not explicitly matched
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Global Helpers ---
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidStr(data, key, minLen, maxLen) {
+      return (key in data) && data[key] is string && data[key].size() >= minLen && data[key].size() <= maxLen;
+    }
+
+    function isOptStr(data, key, maxLen) {
+      return !(key in data) || (data[key] is string && data[key].size() <= maxLen);
+    }
+
+    function isValidTs(val) {
+      return val is timestamp && val <= request.time;
+    }
+
+    function isOptTs(data, key) {
+      return !(key in data) || isValidTs(data[key]);
+    }
+
+    // --- Schema Validators ---
+    function isValidChannelProfile(data, userId) {
+      return data.userId == userId &&
+        isValidStr(data, 'channelName', 1, 120) &&
+        isOptStr(data, 'channelHandle', 100) &&
+        isOptStr(data, 'channelId', 80) &&
+        isOptStr(data, 'channelDescription', 2000) &&
+        isOptStr(data, 'selectedNiche', 150) &&
+        isOptStr(data, 'contentLanguage', 60) &&
+        isOptStr(data, 'brandColors', 160) &&
+        isOptStr(data, 'thumbnailStyle', 400) &&
+        (data.automationState in ['IDLE', 'RUNNING', 'PAUSED', 'STOPPED']) &&
+        data.dailyTargetShorts is int && data.dailyTargetShorts >= 1 && data.dailyTargetShorts <= 20 &&
+        (!('autoPublishEnabled' in data) || data.autoPublishEnabled is bool) &&
+        (!('autoCommentReplyEnabled' in data) || data.autoCommentReplyEnabled is bool) &&
+        isOptStr(data, 'scheduleSummary', 300) &&
+        (!('priorityOrder' in data) || (data.priorityOrder is list && data.priorityOrder.size() <= 10 && (data.priorityOrder.size() == 0 || data.priorityOrder[0] is string))) &&
+        isOptStr(data, 'activeTaskSummary', 400) &&
+        isOptStr(data, 'publicSubscribers', 80) &&
+        isOptStr(data, 'publicViews', 80) &&
+        isOptTs(data, 'lastSyncedAt') &&
+        isValidTs(data.createdAt) &&
+        isValidTs(data.updatedAt);
+    }
+
+    function isValidAgentState(data, userId) {
+      return data.userId == userId &&
+        isValidStr(data, 'agentKey', 1, 64) &&
+        isValidStr(data, 'displayName', 1, 120) &&
+        isOptStr(data, 'roleSummary', 400) &&
+        isOptStr(data, 'groupName', 80) &&
+        (data.status in ['WAITING', 'QUEUED', 'RUNNING', 'COMPLETED', 'FAILED', 'RETRYING', 'PAUSED']) &&
+        isOptStr(data, 'lastTask', 400) &&
+        isOptStr(data, 'lastOutput', 4000) &&
+        isOptStr(data, 'lastError', 1500) &&
+        data.runCount is int && data.runCount >= 0 && data.runCount <= 1000000 &&
+        data.errorCount is int && data.errorCount >= 0 && data.errorCount <= 1000000 &&
+        data.sortOrder is int && data.sortOrder >= 0 && data.sortOrder <= 100 &&
+        isValidTs(data.createdAt) &&
+        isValidTs(data.updatedAt);
+    }
+
+    function isValidProductionJob(data, userId) {
+      return data.userId == userId &&
+        isValidStr(data, 'topic', 1, 240) &&
+        isOptStr(data, 'niche', 150) &&
+        (data.format in ['SHORT_9_16', 'LONG_16_9', 'SQUARE_1_1']) &&
+        isValidStr(data, 'language', 1, 60) &&
+        isOptStr(data, 'editingStyle', 120) &&
+        (data.status in ['QUEUED', 'RUNNING', 'PAUSED', 'COMPLETED', 'FAILED', 'RETRYING']) &&
+        isOptStr(data, 'currentStage', 160) &&
+        data.progressPercent is int && data.progressPercent >= 0 && data.progressPercent <= 100 &&
+        (!('priority' in data) || (data.priority is int && data.priority >= 1 && data.priority <= 10)) &&
+        isOptStr(data, 'dedupHash', 128) &&
+        isOptStr(data, 'storyTitle', 240) &&
+        isOptStr(data, 'hook', 1000) &&
+        isOptStr(data, 'fullScript', 25000) &&
+        isOptStr(data, 'characters', 6000) &&
+        isOptStr(data, 'scenesSummary', 18000) &&
+        isOptStr(data, 'voiceDirection', 4000) &&
+        isOptStr(data, 'musicSfxPlan', 4000) &&
+        isOptStr(data, 'editingPlan', 6000) &&
+        isOptStr(data, 'thumbnailConcept', 4000) &&
+        isOptStr(data, 'seoTitle', 240) &&
+        isOptStr(data, 'seoDescription', 6000) &&
+        isOptStr(data, 'seoTags', 2000) &&
+        isOptStr(data, 'hashtags', 1000) &&
+        isOptStr(data, 'scheduleSlot', 120) &&
+        data.retryCount is int && data.retryCount >= 0 && data.retryCount <= 5 &&
+        isOptStr(data, 'errorMessage', 1500) &&
+        isValidTs(data.createdAt) &&
+        isValidTs(data.updatedAt);
+    }
+
+    function isValidResearchFinding(data, userId) {
+      return data.userId == userId &&
+        isValidStr(data, 'topic', 1, 240) &&
+        isValidStr(data, 'category', 1, 100) &&
+        isValidStr(data, 'summary', 1, 3000) &&
+        isOptStr(data, 'originalityAngle', 1500) &&
+        isOptStr(data, 'demandSignal', 500) &&
+        isOptStr(data, 'saturationSignal', 500) &&
+        isOptStr(data, 'sourceTitle', 300) &&
+        isOptStr(data, 'sourceUrl', 1000) &&
+        isOptStr(data, 'sourceDate', 120) &&
+        isValidTs(data.createdAt) &&
+        isValidTs(data.updatedAt);
+    }
+
+    function isValidMemoryItem(data, userId) {
+      return data.userId == userId &&
+        isValidStr(data, 'category', 1, 80) &&
+        isValidStr(data, 'title', 1, 200) &&
+        isValidStr(data, 'content', 1, 4000) &&
+        isValidTs(data.createdAt) &&
+        isValidTs(data.updatedAt);
+    }
+
+    function isValidAssistantMessage(data, userId) {
+      return data.userId == userId &&
+        (data.sender in ['USER', 'NEXUS']) &&
+        isValidStr(data, 'text', 1, 8000) &&
+        isOptStr(data, 'executedAction', 300) &&
+        isValidTs(data.createdAt);
+    }
+
+    function isValidDailyReport(data, userId) {
+      return data.userId == userId &&
+        isValidStr(data, 'reportDate', 1, 40) &&
+        isValidStr(data, 'summary', 1, 6000) &&
+        isOptStr(data, 'highlights', 6000) &&
+        isOptStr(data, 'errorsSummary', 3000) &&
+        isOptStr(data, 'recommendations', 4000) &&
+        isValidTs(data.createdAt);
+    }
+
+    function isValidErrorLog(data, userId) {
+      return data.userId == userId &&
+        isValidStr(data, 'source', 1, 120) &&
+        isValidStr(data, 'message', 1, 2000) &&
+        isOptStr(data, 'recoveryAction', 500) &&
+        data.resolved is bool &&
+        isValidTs(data.createdAt);
+    }
+
+    function isValidNicheOption(data, userId) {
+      return data.userId == userId &&
+        isValidStr(data, 'name', 1, 140) &&
+        isOptStr(data, 'demandLevel', 80) &&
+        isOptStr(data, 'saturationLevel', 80) &&
+        isOptStr(data, 'difficulty', 80) &&
+        isOptStr(data, 'originalityOpportunity', 800) &&
+        isOptStr(data, 'policyCompatibility', 400) &&
+        isValidStr(data, 'summary', 1, 2000) &&
+        isValidTs(data.createdAt);
+    }
+
+    function isValidBrandingConcept(data, userId) {
+      return data.userId == userId &&
+        isValidStr(data, 'channelName', 1, 120) &&
+        isOptStr(data, 'handleSuggestion', 100) &&
+        isOptStr(data, 'tagline', 300) &&
+        isValidStr(data, 'description', 1, 2500) &&
+        isOptStr(data, 'keywords', 800) &&
+        isOptStr(data, 'brandColors', 200) &&
+        isOptStr(data, 'logoPrompt', 1500) &&
+        isOptStr(data, 'bannerPrompt', 1500) &&
+        isOptStr(data, 'thumbnailIdentity', 800) &&
+        isOptStr(data, 'positioning', 1000) &&
+        isValidTs(data.createdAt);
+    }
+
+    // --- User-Scoped Collections ---
+    match /users/{userId} {
+      match /channel_profile/{docId} {
+        allow get: if isOwner(userId) && isValidId(docId);
+        allow list: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidId(docId) &&
+          incoming().keys().hasAll(['userId', 'channelName', 'automationState', 'dailyTargetShorts', 'createdAt', 'updatedAt']) &&
+          incoming().keys().hasOnly([
+            'userId', 'channelName', 'channelHandle', 'channelId', 'channelDescription',
+            'selectedNiche', 'contentLanguage', 'brandColors', 'thumbnailStyle',
+            'automationState', 'dailyTargetShorts', 'autoPublishEnabled', 'autoCommentReplyEnabled',
+            'scheduleSummary', 'priorityOrder', 'activeTaskSummary', 'publicSubscribers',
+            'publicViews', 'lastSyncedAt', 'createdAt', 'updatedAt'
+          ]) &&
+          isValidChannelProfile(incoming(), userId);
+        allow update: if isOwner(userId) && isValidId(docId) &&
+          isValidChannelProfile(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'channelName', 'channelHandle', 'channelId', 'channelDescription',
+            'selectedNiche', 'contentLanguage', 'brandColors', 'thumbnailStyle',
+            'automationState', 'dailyTargetShorts', 'autoPublishEnabled', 'autoCommentReplyEnabled',
+            'scheduleSummary', 'priorityOrder', 'activeTaskSummary', 'publicSubscribers',
+            'publicViews', 'lastSyncedAt', 'updatedAt'
+          ]);
+        allow delete: if isOwner(userId) && isValidId(docId);
+      }
+
+      match /agents/{agentId} {
+        allow get: if isOwner(userId) && isValidId(agentId);
+        allow list: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidId(agentId) &&
+          incoming().keys().hasAll(['userId', 'agentKey', 'displayName', 'status', 'runCount', 'errorCount', 'sortOrder', 'createdAt', 'updatedAt']) &&
+          incoming().keys().hasOnly([
+            'userId', 'agentKey', 'displayName', 'roleSummary', 'groupName', 'status',
+            'lastTask', 'lastOutput', 'lastError', 'runCount', 'errorCount', 'sortOrder',
+            'createdAt', 'updatedAt'
+          ]) &&
+          isValidAgentState(incoming(), userId);
+        allow update: if isOwner(userId) && isValidId(agentId) &&
+          isValidAgentState(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().agentKey == existing().agentKey &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'displayName', 'roleSummary', 'groupName', 'status', 'lastTask',
+            'lastOutput', 'lastError', 'runCount', 'errorCount', 'sortOrder', 'updatedAt'
+          ]);
+        allow delete: if isOwner(userId) && isValidId(agentId);
+      }
+
+      match /production_jobs/{jobId} {
+        allow get: if isOwner(userId) && isValidId(jobId);
+        allow list: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidId(jobId) &&
+          incoming().keys().hasAll(['userId', 'topic', 'format', 'language', 'status', 'progressPercent', 'retryCount', 'createdAt', 'updatedAt']) &&
+          incoming().keys().hasOnly([
+            'userId', 'topic', 'niche', 'format', 'language', 'editingStyle', 'status',
+            'currentStage', 'progressPercent', 'priority', 'dedupHash', 'storyTitle',
+            'hook', 'fullScript', 'characters', 'scenesSummary', 'voiceDirection',
+            'musicSfxPlan', 'editingPlan', 'thumbnailConcept', 'seoTitle',
+            'seoDescription', 'seoTags', 'hashtags', 'scheduleSlot', 'retryCount',
+            'errorMessage', 'createdAt', 'updatedAt'
+          ]) &&
+          isValidProductionJob(incoming(), userId);
+        allow update: if isOwner(userId) && isValidId(jobId) &&
+          isValidProductionJob(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'topic', 'niche', 'format', 'language', 'editingStyle', 'status',
+            'currentStage', 'progressPercent', 'priority', 'dedupHash', 'storyTitle',
+            'hook', 'fullScript', 'characters', 'scenesSummary', 'voiceDirection',
+            'musicSfxPlan', 'editingPlan', 'thumbnailConcept', 'seoTitle',
+            'seoDescription', 'seoTags', 'hashtags', 'scheduleSlot', 'retryCount',
+            'errorMessage', 'updatedAt'
+          ]);
+        allow delete: if isOwner(userId) && isValidId(jobId);
+      }
+
+      match /research_findings/{findingId} {
+        allow get: if isOwner(userId) && isValidId(findingId);
+        allow list: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidId(findingId) &&
+          incoming().keys().hasAll(['userId', 'topic', 'category', 'summary', 'createdAt', 'updatedAt']) &&
+          incoming().keys().hasOnly([
+            'userId', 'topic', 'category', 'summary', 'originalityAngle',
+            'demandSignal', 'saturationSignal', 'sourceTitle', 'sourceUrl',
+            'sourceDate', 'createdAt', 'updatedAt'
+          ]) &&
+          isValidResearchFinding(incoming(), userId);
+        allow update: if isOwner(userId) && isValidId(findingId) &&
+          isValidResearchFinding(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'topic', 'category', 'summary', 'originalityAngle',
+            'demandSignal', 'saturationSignal', 'sourceTitle', 'sourceUrl',
+            'sourceDate', 'updatedAt'
+          ]);
+        allow delete: if isOwner(userId) && isValidId(findingId);
+      }
+
+      match /memories/{memoryId} {
+        allow get: if isOwner(userId) && isValidId(memoryId);
+        allow list: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidId(memoryId) &&
+          incoming().keys().hasAll(['userId', 'category', 'title', 'content', 'createdAt', 'updatedAt']) &&
+          incoming().keys().hasOnly(['userId', 'category', 'title', 'content', 'createdAt', 'updatedAt']) &&
+          isValidMemoryItem(incoming(), userId);
+        allow update: if isOwner(userId) && isValidId(memoryId) &&
+          isValidMemoryItem(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['category', 'title', 'content', 'updatedAt']);
+        allow delete: if isOwner(userId) && isValidId(memoryId);
+      }
+
+      match /assistant_messages/{msgId} {
+        allow get: if isOwner(userId) && isValidId(msgId);
+        allow list: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidId(msgId) &&
+          incoming().keys().hasAll(['userId', 'sender', 'text', 'createdAt']) &&
+          incoming().keys().hasOnly(['userId', 'sender', 'text', 'executedAction', 'createdAt']) &&
+          isValidAssistantMessage(incoming(), userId);
+        allow update: if false;
+        allow delete: if isOwner(userId) && isValidId(msgId);
+      }
+
+      match /daily_reports/{reportId} {
+        allow get: if isOwner(userId) && isValidId(reportId);
+        allow list: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidId(reportId) &&
+          incoming().keys().hasAll(['userId', 'reportDate', 'summary', 'createdAt']) &&
+          incoming().keys().hasOnly(['userId', 'reportDate', 'summary', 'highlights', 'errorsSummary', 'recommendations', 'createdAt']) &&
+          isValidDailyReport(incoming(), userId);
+        allow update: if false;
+        allow delete: if isOwner(userId) && isValidId(reportId);
+      }
+
+      match /error_logs/{logId} {
+        allow get: if isOwner(userId) && isValidId(logId);
+        allow list: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidId(logId) &&
+          incoming().keys().hasAll(['userId', 'source', 'message', 'resolved', 'createdAt']) &&
+          incoming().keys().hasOnly(['userId', 'source', 'message', 'recoveryAction', 'resolved', 'createdAt']) &&
+          isValidErrorLog(incoming(), userId);
+        allow update: if isOwner(userId) && isValidId(logId) &&
+          isValidErrorLog(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['resolved', 'recoveryAction']);
+        allow delete: if isOwner(userId) && isValidId(logId);
+      }
+
+      match /niche_options/{optionId} {
+        allow get: if isOwner(userId) && isValidId(optionId);
+        allow list: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidId(optionId) &&
+          incoming().keys().hasAll(['userId', 'name', 'summary', 'createdAt']) &&
+          incoming().keys().hasOnly([
+            'userId', 'name', 'demandLevel', 'saturationLevel', 'difficulty',
+            'originalityOpportunity', 'policyCompatibility', 'summary', 'createdAt'
+          ]) &&
+          isValidNicheOption(incoming(), userId);
+        allow update: if false;
+        allow delete: if isOwner(userId) && isValidId(optionId);
+      }
+
+      match /branding_concepts/{conceptId} {
+        allow get: if isOwner(userId) && isValidId(conceptId);
+        allow list: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidId(conceptId) &&
+          incoming().keys().hasAll(['userId', 'channelName', 'description', 'createdAt']) &&
+          incoming().keys().hasOnly([
+            'userId', 'channelName', 'handleSuggestion', 'tagline', 'description',
+            'keywords', 'brandColors', 'logoPrompt', 'bannerPrompt',
+            'thumbnailIdentity', 'positioning', 'createdAt'
+          ]) &&
+          isValidBrandingConcept(incoming(), userId);
+        allow update: if false;
+        allow delete: if isOwner(userId) && isValidId(conceptId);
+      }
+    }
+  }
+}

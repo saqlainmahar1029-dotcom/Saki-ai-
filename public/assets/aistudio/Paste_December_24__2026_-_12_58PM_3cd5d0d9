@@ -1,0 +1,1345 @@
+NEXUS AI
+
+THE ULTIMATE AUTONOMOUS YOUTUBE INTELLIGENCE & PRODUCTION SYSTEM
+
+MASTER ENGINEERING, PRODUCT DESIGN & DEPLOYMENT DIRECTIVE
+
+---
+
+00 — EXECUTIVE MISSION
+
+You are not being asked to create an ordinary mobile application, a chatbot, a dashboard mockup, or a simple YouTube automation website.
+
+You are being commissioned to ENGINEER AND DELIVER a complete, production-oriented, autonomous AI YouTube operating system.
+
+The product must combine:
+
+- Advanced AI intelligence.
+- Autonomous multi-agent orchestration.
+- Real-time internet research.
+- YouTube trend intelligence.
+- Original content creation.
+- AI image generation.
+- AI video generation.
+- Professional video editing.
+- Voice and sound production.
+- Thumbnail creation.
+- SEO optimization.
+- YouTube channel management.
+- Automated publishing.
+- Cloud-based continuous execution.
+- Persistent memory.
+- Performance analytics.
+- Automatic recovery.
+- Premium 3D Android application.
+
+The application must look and feel like a world-class commercial AI product.
+
+The backend must perform genuine operations.
+
+The AI must create actual content and complete actual workflows.
+
+A visually impressive interface without working functionality is a failed delivery.
+
+Your objective is to build the real system.
+
+---
+
+01 — PROJECT IDENTITY AND BRANDING
+
+Product identity: NEXUS AI
+
+Product category: Personal Autonomous AI YouTube Studio.
+
+Brand personality:
+
+- Intelligent.
+- Futuristic.
+- Professional.
+- Premium.
+- Powerful.
+- Minimal.
+- Cinematic.
+- Technologically advanced.
+
+Create an original visual brand identity.
+
+Design:
+
+- Original NEXUS AI logo.
+- Premium application icon.
+- Brand typography.
+- Color system.
+- Motion identity.
+- 3D visual language.
+- Consistent interface elements.
+
+The brand must look like a professionally funded international AI technology product.
+
+Do not use generic template branding.
+
+The AI must also provide a separate branding assistant for the connected YouTube channel, which can generate the channel name, logo, banner, description and visual identity.
+
+---
+
+02 — NON-NEGOTIABLE API AND CONFIGURATION POLICY
+
+IMPORTANT: DO NOT MISUNDERSTAND THIS REQUIREMENT.
+
+The owner does not want to manually configure technical infrastructure.
+
+The application and its development environment MUST use the necessary APIs and integrations where they are required.
+
+However:
+
+1. Never ask the owner to manually generate an API key.
+2. Never ask the owner to copy and paste an API key.
+3. Never create an API-key entry screen.
+4. Never create visible API configuration settings.
+5. Never expose credentials in the Android application.
+6. Never ask the owner to manually configure complicated developer dashboards.
+7. Never silently activate paid services or billing.
+
+Instead:
+
+- Use Google AI Studio's available built-in capabilities.
+- Automatically identify required Google services.
+- Automatically configure supported Google integrations.
+- Automatically prepare OAuth configuration where supported.
+- Automatically configure required backend connections where supported.
+- Use secure server-side credentials and managed authentication.
+- Provision compatible cloud resources through supported deployment mechanisms.
+- Use official YouTube Data API and YouTube Analytics integrations where required.
+- Use Google-supported authentication and authorization.
+- Use free and open-source technologies for additional production engines.
+- Keep credentials on the server, never inside the APK.
+
+If a one-time Google consent, OAuth approval, Android permission, or cloud deployment authorization is required, present the exact official authorization screen.
+
+The owner should not have to understand API development or manually manage keys.
+
+If automatic configuration is technically unavailable, explain the precise blocker and implement the best supported alternative. Never pretend configuration succeeded.
+
+Cost policy
+
+Use free Google AI Studio capabilities, free available integrations and free/open-source tools wherever possible.
+
+Do not activate paid subscriptions or paid fallback services.
+
+Never silently enable billing.
+
+If a Google or cloud feature requires a paid plan, stop before activating it and clearly explain the limitation.
+
+---
+
+03 — PRODUCT ARCHITECTURE
+
+Build a complete architecture consisting of:
+
+A. Android application.
+
+B. Central AI orchestration engine.
+
+C. Specialized AI agents.
+
+D. Independent cloud backend.
+
+E. Persistent task queue.
+
+F. Database and memory.
+
+G. Video processing workers.
+
+H. Secure file storage.
+
+I. Google OAuth and YouTube integration.
+
+J. Analytics and monitoring.
+
+K. Automatic error recovery.
+
+The Android application is the owner's control center.
+
+The cloud backend is the independent execution environment.
+
+The AI orchestration engine coordinates all specialized agents.
+
+The database maintains persistent information and task states.
+
+The processing workers execute actual video, image and audio operations.
+
+All components must communicate through real, documented interfaces.
+
+---
+
+04 — ANDROID APPLICATION REQUIREMENTS
+
+Build a professional Android application.
+
+Preferred implementation: Native Android using Kotlin and Jetpack Compose.
+
+Use a reliable Android-compatible architecture.
+
+Requirements:
+
+- Proper installable APK.
+- Full-screen mobile interface.
+- Fast startup.
+- Responsive navigation.
+- Persistent application state.
+- Secure local storage.
+- Reliable cloud synchronization.
+- Background status updates.
+- Crash recovery.
+- Proper Android permission handling.
+- Compatibility with modern Android devices.
+
+If direct APK compilation is unavailable, generate the complete Android Studio project and build configuration.
+
+Never label an unbuilt project as an installed or tested APK.
+
+---
+
+05 — EXTREME PREMIUM 3D UI/UX DESIGN
+
+This is a major requirement.
+
+The app must have an exceptional 3D futuristic interface.
+
+Do not create a flat, ordinary dashboard.
+
+Design a premium, cinematic and visually sophisticated experience.
+
+Visual direction
+
+Use:
+
+- Deep black.
+- Obsidian.
+- Graphite.
+- Metallic silver.
+- Electric blue.
+- Violet.
+- Subtle ultraviolet gradients.
+- Premium glass surfaces.
+- Controlled reflections.
+- Soft ambient lighting.
+
+3D elements
+
+Create:
+
+- A central animated AI intelligence core.
+- 3D-inspired agent activity visualization.
+- Floating glass panels.
+- Layered depth.
+- Subtle parallax.
+- Animated energy indicators.
+- Cinematic loading transitions.
+- Beautifully animated status elements.
+- Premium 3D-inspired buttons and cards.
+
+Use actual 3D rendering where it provides meaningful value. Use optimized real-time effects for mobile performance.
+
+Do not use excessive animations that slow down the application.
+
+Home screen
+
+The home screen must contain:
+
+1. NEXUS AI identity.
+2. Animated central AI core.
+3. Large premium START button.
+4. STOP button.
+5. PAUSE button.
+6. RESUME button.
+7. YouTube channel information.
+8. Automation status.
+9. Active production task.
+10. Agent activity.
+11. Cloud connection status.
+12. Today's production summary.
+
+The START button must activate the actual automation backend.
+
+The STOP button must stop new automation jobs safely.
+
+PAUSE must pause eligible work.
+
+RESUME must continue pending work.
+
+These controls must never be decorative.
+
+Navigation
+
+Create a polished navigation system with:
+
+- HOME.
+- AI ASSISTANT.
+- VIDEO STUDIO.
+- RESEARCH.
+- AI AGENTS.
+- ANALYTICS.
+- SETTINGS.
+
+Every screen must have a consistent visual identity.
+
+---
+
+06 — ACCESS AND GOOGLE ACCOUNT CONNECTION
+
+No traditional registration or login system.
+
+No username/password registration.
+
+No membership.
+
+No license keys.
+
+No admin panel.
+
+No unnecessary PIN or biometric requirement.
+
+The first screen must display:
+
+CONTINUE WITH YOUR YOUTUBE CHANNEL
+
+After tapping:
+
+1. Start official Google account authorization.
+2. Show available Google accounts.
+3. Discover accessible YouTube channels.
+4. Allow selection of one channel.
+5. Connect the selected channel.
+6. Securely store authorization tokens.
+7. Initialize the channel intelligence system.
+
+Exactly one channel is the active connected channel.
+
+Do not repeatedly ask for permission if valid authorization already exists.
+
+If authorization expires or is revoked, explain why and request official reauthorization.
+
+The owner must retain independent access to the YouTube account.
+
+---
+
+07 — COMPLETE PERMISSION MANAGEMENT
+
+Create a permission management layer.
+
+Identify permissions required for:
+
+- Google account connection.
+- YouTube channel management.
+- Video uploads.
+- Analytics.
+- Selected file access.
+- Notifications.
+- Network access.
+- Cloud synchronization.
+- Background status updates.
+- Microphone access for voice commands.
+- Other features that genuinely require permissions.
+
+Request each permission at the correct time.
+
+Explain its purpose in simple language.
+
+Use official Android and Google permission mechanisms.
+
+Never attempt to bypass system permission controls.
+
+Never request unnecessary access to private data.
+
+Use Android's system file picker rather than unrestricted gallery access.
+
+Where permissions are denied, gracefully disable the affected feature and explain the reason.
+
+---
+
+08 — FIRST-TIME AUTONOMOUS CHANNEL SETUP
+
+After connecting the YouTube channel, activate the Channel Intelligence Agent.
+
+It must research and propose professional branding.
+
+Generate:
+
+- Channel name options.
+- Logo concepts.
+- Banner designs.
+- Channel description.
+- About section.
+- Keywords.
+- Brand colors.
+- Thumbnail identity.
+- Content positioning.
+
+Check available public information about existing channels and handles.
+
+Do not claim guaranteed uniqueness.
+
+Allow the owner to select the preferred brand identity.
+
+Generate actual image files for the logo and banner using available image-generation capabilities.
+
+Prepare the supported YouTube channel updates.
+
+Apply only changes supported by the connected account and official platform interfaces.
+
+---
+
+09 — NICHE DISCOVERY AND VIRAL INTELLIGENCE
+
+Create a dedicated Niche Intelligence Agent.
+
+It must investigate multiple content categories.
+
+Examples:
+
+- AI animated stories.
+- 2D cartoon stories.
+- 3D animated stories.
+- Realistic AI stories.
+- Emotional storytelling.
+- Mystery.
+- Suspense.
+- Documentary.
+- Inspirational content.
+- Educational content.
+- Entertainment.
+- Other emerging niches.
+
+Analyze:
+
+- Current demand.
+- Search interest.
+- Competitor activity.
+- Public engagement.
+- Content saturation.
+- Audience interests.
+- Production difficulty.
+- Originality opportunities.
+- Long-term potential.
+- YouTube policy compatibility.
+
+Use real available public information.
+
+Do not invent views, subscribers or performance statistics.
+
+Present the strongest niche recommendations.
+
+The owner selects the niche.
+
+After selection:
+
+- Keep the niche fixed.
+- Research fresh topics within that niche.
+- Create different original stories.
+- Learn from previous performance.
+- Avoid repetitive content.
+- Change niche only when the owner requests it.
+
+---
+
+10 — AUTONOMOUS INTERNET RESEARCH ENGINE
+
+Build a real research engine.
+
+Research publicly available information from:
+
+- YouTube.
+- Google Search.
+- Public news sources.
+- Public articles.
+- Public competitor channels.
+- Public audience comments.
+- Available trend services.
+- Other accessible public information sources.
+
+The engine must:
+
+1. Discover relevant topics.
+2. Identify growing interest.
+3. Analyze competing content.
+4. Compare content formats.
+5. Study audience reactions.
+6. Detect repeated ideas.
+7. Identify originality opportunities.
+8. Check important factual claims.
+9. Track source dates.
+10. Preserve useful findings.
+
+Use multiple sources where practical.
+
+Never copy another creator's complete script, video, thumbnail or identity.
+
+Create original work.
+
+---
+
+11 — CENTRAL AI BRAIN AND MULTI-AGENT SYSTEM
+
+Create one central orchestrator.
+
+The orchestrator assigns tasks and coordinates specialized agents.
+
+Required agents:
+
+1. Main Intelligence Agent.
+
+2. Research Agent.
+
+3. Trend Intelligence Agent.
+
+4. Niche Discovery Agent.
+
+5. Channel Branding Agent.
+
+6. Story Development Agent.
+
+7. Scriptwriting Agent.
+
+8. Character Design Agent.
+
+9. Image Generation Agent.
+
+10. Video Generation Agent.
+
+11. Animation Agent.
+
+12. Professional Editing Agent.
+
+13. Voice Generation Agent.
+
+14. Music Agent.
+
+15. Sound Design Agent.
+
+16. Thumbnail Agent.
+
+17. SEO Agent.
+
+18. Publishing Agent.
+
+19. Analytics Agent.
+
+20. Memory Agent.
+
+21. Cloud Scheduling Agent.
+
+22. Error Recovery Agent.
+
+Every agent must have:
+
+- Defined responsibilities.
+- Real inputs.
+- Real outputs.
+- Persistent task state.
+- Error handling.
+- Communication with the orchestrator.
+- Execution records.
+
+Display actual agent states:
+
+WAITING / QUEUED / RUNNING / COMPLETED / FAILED / RETRYING / PAUSED.
+
+Do not simulate activity.
+
+---
+
+12 — ORIGINAL STORY AND SCRIPT ENGINE
+
+Create a professional creative writing engine.
+
+Generate original:
+
+- Stories.
+- Scripts.
+- Scene descriptions.
+- Character dialogue.
+- Narration.
+- Story arcs.
+- Hooks.
+- Endings.
+- Series concepts.
+
+Support:
+
+- Emotional storytelling.
+- Mystery.
+- Suspense.
+- Cinematic storytelling.
+- Inspirational stories.
+- Documentary storytelling.
+- Entertainment.
+
+The AI must determine the appropriate structure.
+
+Maintain character consistency in continuing stories.
+
+Use different characters for independent stories.
+
+Avoid repetitive scripts and low-quality mass production.
+
+Support Urdu, English, Hindi, Sindhi, Saraiki, Arabic, Spanish and French.
+
+Understand the owner's Roman Urdu commands.
+
+Select a suitable content language according to the audience and topic.
+
+---
+
+13 — REAL IMAGE GENERATION SYSTEM
+
+Build an image production pipeline.
+
+It must support:
+
+- Text-to-image generation.
+- Character design.
+- Scene generation.
+- Background creation.
+- Environment creation.
+- Cinematic compositions.
+- Consistent characters.
+- Thumbnail artwork.
+- Visual assets.
+
+Use Google AI Studio's available image-generation capabilities and compatible free/open-source models where available.
+
+Generate real image files.
+
+Store generated assets securely.
+
+Maintain visual consistency across scenes.
+
+---
+
+14 — REAL VIDEO GENERATION AND ANIMATION ENGINE
+
+Build an actual video generation workflow.
+
+Support available capabilities for:
+
+- Text-to-video.
+- Image-to-video.
+- Scene animation.
+- Character animation.
+- 2D animation.
+- 3D animation.
+- Cinematic camera movement.
+- Environmental animation.
+- Visual storytelling.
+
+Use compatible free/open-source models and tools.
+
+Create a modular system so additional engines can be integrated later.
+
+Do not pretend a video has been generated when only an image or storyboard exists.
+
+If a particular video-generation capability is unavailable, clearly report the limitation and use a genuinely supported alternative.
+
+---
+
+15 — PROFESSIONAL VIDEO EDITING ENGINE
+
+Create an independent reusable video editing system.
+
+Use appropriate free/open-source technologies, including:
+
+- FFmpeg.
+- OpenCV.
+- Blender.
+- MoviePy where suitable.
+- Other compatible open-source libraries.
+
+Build real editing workflows.
+
+Features:
+
+- Multi-scene timeline.
+- Multi-layer composition.
+- Scene transitions.
+- Color grading.
+- Cinematic filters.
+- Motion effects.
+- Camera movement.
+- Smooth zoom.
+- Motion blur.
+- Speed ramping.
+- Slow motion.
+- Audio synchronization.
+- Sound mixing.
+- Rendering.
+- Exporting.
+
+Automatically select editing techniques based on the story.
+
+Support:
+
+- Cinematic.
+- Realistic.
+- Emotional.
+- Documentary.
+- Fast-paced Shorts.
+- 2D animation.
+- 3D animation.
+- Suspense.
+- Story-based editing.
+
+The final output must be a complete playable MP4.
+
+No fake slideshow presented as a video.
+
+No subtitles.
+
+No captions.
+
+No spoken-word text overlays.
+
+No unnecessary text inside videos.
+
+Channel logo and watermark are permitted.
+
+---
+
+16 — VOICE, MUSIC AND SOUND ENGINE
+
+Build a real audio-production pipeline.
+
+Voice capabilities:
+
+- Natural narration.
+- Consistent narrator identity.
+- Character-specific voices.
+- Emotional delivery.
+- Correct pronunciation.
+- Appropriate pacing.
+- Multilingual speech.
+
+Languages:
+
+- Urdu.
+- English.
+- Hindi.
+- Sindhi.
+- Saraiki.
+- Arabic.
+- Spanish.
+- French.
+
+Music and sound:
+
+- Emotional background music.
+- Cinematic music.
+- Suspense.
+- Drama.
+- Inspiration.
+- Ambient sound.
+- Sound effects.
+- Audio balancing.
+- Scene synchronization.
+
+Use original, properly licensed or legally usable audio.
+
+Do not generate copyright-infringing copies of existing songs.
+
+---
+
+17 — AUTOMATIC THUMBNAIL AND SEO SYSTEM
+
+Create a separate Thumbnail Intelligence Agent.
+
+Generate original thumbnails.
+
+The AI must choose:
+
+- Best scene.
+- Main subject.
+- Facial expression where appropriate.
+- Composition.
+- Contrast.
+- Colors.
+- Branding.
+- Short readable text where suitable.
+
+SEO Agent must generate:
+
+- Video title.
+- Description.
+- Hashtags.
+- Tags where supported.
+- Relevant metadata.
+- Search-friendly wording.
+
+Avoid misleading clickbait.
+
+---
+
+18 — AUTONOMOUS VIDEO PRODUCTION
+
+Default publishing target:
+
+TWO SHORTS PER DAY.
+
+This is a default target, not a generation limit.
+
+The owner may request additional videos.
+
+The system must support:
+
+- YouTube Shorts.
+- Long-form videos.
+- 9:16 vertical.
+- 16:9 landscape.
+- 1:1 square.
+- Multi-part stories.
+- Animated series.
+- Batch production.
+- Multiple queued jobs.
+- Parallel processing where resources allow.
+
+The AI decides:
+
+- Topic.
+- Story.
+- Script.
+- Duration.
+- Scene count.
+- Characters.
+- Visual style.
+- Narrator.
+- Music.
+- Editing.
+- Thumbnail.
+- SEO.
+- Publishing schedule.
+
+The owner chooses the initial niche and approves the initial content direction.
+
+Once automation and automatic publishing are enabled, do not ask for approval before every individual upload.
+
+---
+
+19 — YOUTUBE CHANNEL MANAGEMENT
+
+Integrate official Google and YouTube capabilities.
+
+Use the appropriate official services, including:
+
+- Google OAuth.
+- YouTube Data API.
+- YouTube Analytics API.
+- Other officially supported Google integrations.
+
+Where supported by authorization:
+
+- Upload videos.
+- Update titles.
+- Update descriptions.
+- Set thumbnails.
+- Manage supported metadata.
+- Manage playlists.
+- Schedule publishing.
+- Retrieve channel analytics.
+- Read accessible comments.
+- Manage supported channel information.
+
+For unsupported YouTube Studio settings, do not claim successful changes.
+
+Respect platform policies, API quotas, authorization scopes and copyright rules.
+
+The owner remains free to manage the channel independently.
+
+Comments
+
+Support:
+
+- Comment analysis.
+- Spam detection.
+- Frequently asked questions.
+- Sentiment analysis.
+- Suggested replies.
+
+Automatic comment replies must remain disabled until the owner explicitly enables them.
+
+Monetization
+
+The owner personally handles the monetization application.
+
+The AI must:
+
+- Monitor available eligibility information.
+- Explain relevant requirements.
+- Analyze channel readiness.
+- Identify possible policy risks.
+- Suggest improvements.
+
+Never guarantee monetization approval.
+
+---
+
+20 — INDEPENDENT CLOUD SERVER AND 24/7 EXECUTION
+
+CRITICAL REQUIREMENT.
+
+The application must not depend on the phone remaining switched on.
+
+Build an independent cloud execution system.
+
+The owner presses START.
+
+The cloud backend activates automation.
+
+It must continue working when:
+
+- The application is closed.
+- The phone screen is locked.
+- The owner opens another app.
+- The phone restarts.
+- The phone is switched off.
+
+The cloud server must independently handle:
+
+- Research.
+- Scriptwriting.
+- Image generation.
+- Video generation.
+- Video rendering.
+- Audio production.
+- Scheduling.
+- Uploading.
+- Analytics.
+- Memory.
+- Error recovery.
+
+Build:
+
+- Persistent cloud workers.
+- Background task queue.
+- Job scheduler.
+- Database.
+- Cloud file storage.
+- Processing pipeline.
+- Monitoring.
+- Automatic recovery.
+- Secure backend endpoints.
+
+The mobile app must reconnect to the cloud and display the actual current state.
+
+If the app loses internet connectivity, cloud jobs must remain stored.
+
+After reconnecting, the app must synchronize current progress.
+
+Use a hosting and deployment solution compatible with the available free resources.
+
+Do not assume a free hosting plan provides unlimited or uninterrupted 24/7 computing.
+
+Never claim continuous execution unless the deployed backend actually supports it.
+
+---
+
+21 — AUTOMATIC CLOUD PROVISIONING
+
+Do not leave the owner with a list of infrastructure tasks.
+
+Inspect available deployment capabilities.
+
+Automatically prepare and configure, wherever supported:
+
+- Backend environment.
+- Database.
+- Storage.
+- Worker services.
+- Scheduler.
+- Secure environment variables.
+- Authentication.
+- Monitoring.
+- Deployment configuration.
+- Application-backend connection.
+
+Use secure managed credentials.
+
+Never embed private credentials in the APK.
+
+If a cloud resource needs one-time owner approval, request that approval through the official provider interface.
+
+After approval, continue configuration automatically.
+
+Provide a clear deployment report.
+
+---
+
+22 — PERMANENT MEMORY AND LEARNING
+
+Create a persistent AI memory system.
+
+Remember:
+
+- Owner's selected niche.
+- Channel identity.
+- Brand assets.
+- Production preferences.
+- Previous topics.
+- Previous scripts.
+- Video history.
+- Story continuity.
+- Successful content formats.
+- Weak-performing formats.
+- Audience feedback.
+- Available analytics.
+- Previous errors.
+- Improvements.
+
+Use real historical information.
+
+Never invent past results.
+
+Allow the owner to request changes to preferences or memory.
+
+---
+
+23 — ADVANCED ANALYTICS
+
+Create an advanced analytics dashboard.
+
+Display available real metrics:
+
+- Views.
+- Subscribers.
+- Watch time.
+- Retention where available.
+- Video performance.
+- Audience engagement.
+- Growth.
+- Estimated revenue where available.
+
+Include:
+
+- Daily analytics.
+- Weekly analytics.
+- Monthly analytics.
+- Performance graphs.
+- Topic comparison.
+- Content performance.
+- Audience trends.
+- Improvement recommendations.
+
+Use real connected-channel data.
+
+If a metric is unavailable, label it unavailable rather than inventing a value.
+
+---
+
+24 — DAILY INTELLIGENCE REPORT
+
+Generate a daily report containing:
+
+- Research completed.
+- New trends discovered.
+- Topics identified.
+- Production tasks.
+- Completed videos.
+- Publishing status.
+- Agent activity.
+- Cloud status.
+- Errors and retries.
+- Available channel performance.
+- Improvement recommendations.
+
+The report must be based on actual recorded activity.
+
+---
+
+25 — OWNER AI ASSISTANT
+
+Create a natural-language assistant.
+
+It must understand Roman Urdu, Urdu and English commands.
+
+Support voice input and text input.
+
+Example commands:
+
+"Jarvis, automation start karo."
+
+"Research naye viral topics."
+
+"Mujhe aaj ki report dikhao."
+
+"Ek aur video generate karo."
+
+"Channel analytics dikhao."
+
+"Production pause karo."
+
+"Automation resume karo."
+
+"AI agents ka status dikhao."
+
+"Current niche ke andar naye ideas find karo."
+
+"Publishing schedule update karo."
+
+"Cloud server ka status batao."
+
+The assistant must execute real supported actions.
+
+It must not merely respond with text claiming an action was completed.
+
+---
+
+26 — TASK PRIORITY SYSTEM
+
+Use this default priority:
+
+1. Owner commands.
+2. Critical recovery tasks.
+3. Scheduled publishing.
+4. Active production jobs.
+5. Research and analytics.
+
+Allow the owner to change priorities.
+
+Do not interrupt an active rendering job unnecessarily.
+
+Preserve completed work.
+
+---
+
+27 — ERROR RECOVERY AND RELIABILITY
+
+Build a real recovery system.
+
+Include:
+
+- Persistent task queue.
+- Automatic retries.
+- Duplicate prevention.
+- Interrupted-job recovery.
+- Internet reconnection.
+- Cloud worker monitoring.
+- Storage monitoring.
+- Backup management.
+- Error logs.
+- Failure notifications.
+- Job resumption.
+- Secure token refresh where supported.
+
+Retry recoverable upload failures up to five times.
+
+Never mark an operation complete until its actual result has been confirmed.
+
+---
+
+28 — DATA SECURITY
+
+Implement:
+
+- Secure OAuth token storage.
+- Encrypted sensitive data.
+- Secure backend communication.
+- Private cloud storage.
+- Access control.
+- Safe session handling.
+- Secure backups.
+- Disconnect and revocation support.
+
+Do not expose credentials in source code, logs or APK files.
+
+Do not claim perfect security.
+
+---
+
+29 — PERFORMANCE ENGINEERING
+
+The app must:
+
+- Start quickly.
+- Use optimized rendering.
+- Minimize unnecessary network requests.
+- Avoid blocking the UI.
+- Handle large video files.
+- Support queued rendering.
+- Preserve state.
+- Recover after crashes.
+- Work reliably on ordinary Android hardware.
+
+Heavy video rendering must happen on compatible cloud workers rather than depending entirely on the phone.
+
+---
+
+30 — IMPLEMENTATION ROADMAP
+
+Build the actual system in the following stages.
+
+STAGE 1 — Product architecture and technical feasibility.
+
+STAGE 2 — Premium 3D Android interface.
+
+STAGE 3 — Backend and database.
+
+STAGE 4 — Google OAuth and YouTube connection.
+
+STAGE 5 — Cloud infrastructure and workers.
+
+STAGE 6 — AI orchestration and specialized agents.
+
+STAGE 7 — Niche research and trend intelligence.
+
+STAGE 8 — Original story and script production.
+
+STAGE 9 — Image and video generation.
+
+STAGE 10 — Voice, music and sound production.
+
+STAGE 11 — Professional video editing.
+
+STAGE 12 — Thumbnail and SEO.
+
+STAGE 13 — YouTube upload and scheduling.
+
+STAGE 14 — Memory and analytics.
+
+STAGE 15 — Recovery and security.
+
+STAGE 16 — Full integration testing.
+
+STAGE 17 — Android APK packaging.
+
+Do not stop after completing the visual interface.
+
+Continue implementation until all feasible components are integrated.
+
+---
+
+31 — REAL-WORLD ACCEPTANCE TESTS
+
+The project is not complete until the following are tested:
+
+A. The Android application launches.
+
+B. The Google account connection works.
+
+C. The correct YouTube channel is discovered.
+
+D. Required authorization works.
+
+E. Initial channel research works.
+
+F. Niche discovery returns real information.
+
+G. Original scripts are generated.
+
+H. Images are actually generated.
+
+I. Video generation or a real supported video-production pipeline works.
+
+J. Voice audio is actually produced.
+
+K. The complete video renders as MP4.
+
+L. The thumbnail is actually created.
+
+M. YouTube publishing succeeds.
+
+N. Duplicate prevention works.
+
+O. Cloud automation continues independently of the phone.
+
+P. Reconnection works after internet interruption.
+
+Q. Agent states reflect real execution.
+
+R. Memory persists.
+
+S. Analytics use actual available channel information.
+
+T. The APK installs and operates correctly.
+
+For each test, record:
+
+- Test name.
+- Expected result.
+- Actual result.
+- Pass or fail.
+- Error details.
+- Fix applied.
+
+Do not mark failed tests as passed.
+
+---
+
+32 — FINAL DELIVERY REQUIREMENTS
+
+Deliver:
+
+1. Complete Android source project.
+2. Complete backend source.
+3. Database schema.
+4. Agent orchestration system.
+5. Video processing pipeline.
+6. Google integration.
+7. Cloud deployment configuration.
+8. Secure configuration.
+9. Build instructions.
+10. APK where successfully compiled.
+11. Test report.
+12. Deployment status.
+13. Known limitations.
+
+The application must have real working functions.
+
+No fake interface.
+
+No fake agents.
+
+No fake progress.
+
+No fake uploads.
+
+No fake video generation.
+
+No manual API-key entry.
+
+No paid-service activation.
+
+No unsupported claims.
+
+---
+
+33 — FINAL ENGINEERING DIRECTIVE
+
+Think like a senior engineering company delivering an international AI product.
+
+Do not take shortcuts.
+
+Do not replace backend engineering with frontend animations.
+
+Do not create buttons that do nothing.
+
+Do not invent successful results.
+
+Do not stop at a beautiful dashboard.
+
+Use the actual capabilities available in Google AI Studio and its supported development environment.
+
+Automatically configure every supported integration and deployment resource.
+
+When owner authorization is genuinely required, request it clearly and only once where possible.
+
+Build the most complete, reliable, professional and autonomous system the available environment can genuinely support.
+
+FINAL OBJECTIVE
+
+Deliver NEXUS AI as a premium, 3D, autonomous Android YouTube operating system.
+
+A single START command should activate the connected cloud automation system.
+
+The AI should research, plan, create, edit, render, optimize, schedule and publish original content through genuinely working integrations.
+
+The phone should function as the owner's control center, while the independent cloud backend performs continuous work.
+
+BUILD THE ACTUAL PRODUCT. NOT A DEMONSTRATION OF THE PRODUCT.

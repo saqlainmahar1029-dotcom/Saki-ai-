@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS AI",
+  "description": "Autonomous AI YouTube intelligence and production operating system with multi-agent orchestration, research, scriptwriting, studio production, analytics, and bilingual Roman Urdu/English assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
